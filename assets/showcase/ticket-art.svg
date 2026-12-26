@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" role="img" aria-label="DULE Design ticket illustration">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#a8b3a1" stroke-opacity=".17"/></pattern>
+    <pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0v8" stroke="#243021" stroke-opacity=".2" stroke-width="3"/></pattern>
+    <filter id="shadow" x="-30%" y="-50%" width="160%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="800" height="490" fill="#202a34"/>
+  <rect width="800" height="490" fill="url(#grid)"/>
+  <circle cx="400" cy="245" r="187" fill="none" stroke="#9ba894" stroke-opacity=".25"/>
+  <circle cx="400" cy="245" r="213" fill="none" stroke="#9ba894" stroke-opacity=".18" stroke-dasharray="4 7"/>
+  <g transform="translate(400 250) rotate(-10)">
+    <rect x="-275" y="-110" width="555" height="245" rx="20" fill="#0c100c" opacity=".65" filter="url(#shadow)"/>
+    <g transform="translate(12 -20) rotate(5)">
+      <path d="M-270-110h540q15 0 15 15v190q0 15-15 15h-540q-15 0-15-15V-95q0-15 15-15Z" fill="#354352" stroke="#19212a" stroke-width="3"/>
+    </g>
+    <path d="M-270-110h540q15 0 15 15v73a22 22 0 0 0 0 44v73q0 15-15 15h-540q-15 0-15-15V22a22 22 0 0 0 0-44v-73q0-15 15-15Z" fill="#46586a" stroke="#19212a" stroke-width="3"/>
+    <path d="M120-108v216" stroke="#94a6b8" stroke-width="2" stroke-dasharray="5 7"/>
+    <path d="M-260-92h358v184h-358Z" fill="none" stroke="#8395a7" stroke-width="1.5"/>
+    <path d="M140-91h124v182H140Z" fill="url(#stripe)"/>
+    <g fill="#dce3e9" font-family="Arial, Helvetica, sans-serif">
+      <text x="-239" y="-61" font-size="14" font-weight="700" letter-spacing="3">DULE / SUPPORT</text>
+      <text x="-244" y="10" font-size="49" font-weight="900" letter-spacing="-3">DULE DESIGN</text>
+      <text x="-239" y="66" font-size="14" font-weight="700" letter-spacing="2">TICKET CONTROL PANEL</text>
+      <text x="202" y="-49" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="2">PASS</text>
+      <text x="202" y="65" font-size="14" font-weight="700" text-anchor="middle">002</text>
+    </g>
+    <g stroke="#dce3e9" stroke-width="4">
+      <path d="M163-28v65m8-65v65m8-65v65m13-65v65m7-65v65m11-65v65m8-65v65m13-65v65m7-65v65"/>
+    </g>
+  </g>
+  <g fill="#c4cebf"><circle cx="55" cy="49" r="4"/><circle cx="745" cy="441" r="4"/></g>
+  <g stroke="#c4cebf" stroke-opacity=".6" stroke-width="2"><path d="M55 64v23m-12-12h24M745 403v23m-12-12h24"/></g>
+</svg>

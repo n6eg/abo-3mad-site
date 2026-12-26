@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="RES 4 Trainer project artwork">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#718498" stroke-opacity=".13"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151b22"/><stop offset="1" stop-color="#202c38"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8797a8"/><stop offset="1" stop-color="#46586b"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#line)">
+    <path d="M415 332 584 245 745 314 575 402Z" opacity=".45"/>
+    <path d="m415 305 169-87 161 69-170 88Z" opacity=".55"/>
+    <path d="m415 278 169-87 161 69-170 88Z" opacity=".65"/>
+    <path d="m415 251 169-87 161 69-170 88Z" opacity=".75"/>
+    <path d="m415 224 169-87 161 69-170 88Z"/>
+    <path d="m449 207 161 69m-127-86 161 69m-127-86 161 69m-127-86 161 69M447 238l169-87m-137 101 169-87m-137 101 169-87m-137 101 169-87" opacity=".6"/>
+  </g>
+  <g fill="#c9d2dc" font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="67" font-size="13" font-weight="700" letter-spacing="3" fill="#9eafc0">DULE / PROJECT 05</text>
+    <text x="45" y="204" font-size="76" font-weight="800" letter-spacing="-5">RES 4</text>
+    <text x="48" y="261" font-size="47" font-weight="700" letter-spacing="-2" fill="#a7b7c8">TRAINER</text>
+    <text x="49" y="364" font-size="13" font-weight="600" letter-spacing="2" fill="#9eafc0">IN DEVELOPMENT</text>
+  </g>
+  <path d="M48 294h252" stroke="#526477" stroke-width="1"/>
+  <g stroke="#718498" stroke-opacity=".55"><path d="M24 39V24h15m722 0h15v15M24 411v15h15m722 0h15v-15" fill="none"/></g>
+</svg>
